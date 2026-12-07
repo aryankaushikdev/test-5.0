@@ -90,12 +90,15 @@ main{position:relative;z-index:2}
 .swap:hover .lo,.swap:active .lo,a:focus-visible .swap .lo,.swap.shine .lo{opacity:0}
 .brand .lo{height:28px;width:auto}
 .nav{display:flex;flex-wrap:nowrap;gap:4px;margin-left:auto;min-width:0}
+.nav a.nv-perks{border-color:rgba(255,214,107,.55);color:var(--gold)}
 .nav a{display:inline-flex;align-items:center;gap:5px;min-height:38px;padding:0 10px;white-space:nowrap;flex:0 0 auto;border-radius:999px;border:1.5px dashed rgba(244,238,225,.3);text-decoration:none;font-size:13px;color:var(--soft);transition:border-color .2s ease,color .2s ease,background .2s ease}
 .nav a b{font-family:var(--mono);font-weight:700;font-size:12px}
 .nav a:hover{color:var(--cream);border-color:var(--cream)}
 .nv-swag{position:relative}.nv-eq{display:inline-flex;align-items:flex-end;gap:2px;height:13px;width:0;opacity:0;overflow:hidden;transition:width .25s ease,opacity .2s ease}.nv-eq i{display:block;width:3px;height:35%;border-radius:1px;background:linear-gradient(180deg,var(--gold),var(--orange-t));animation:nvEq .8s ease-in-out infinite alternate;animation-play-state:paused}.nv-eq i:nth-child(2){animation-delay:-.3s;animation-duration:.7s}.nv-eq i:nth-child(3){animation-delay:-.55s;animation-duration:.95s}.nv-eq i:nth-child(4){animation-delay:-.15s;animation-duration:.65s}@keyframes nvEq{0%{height:25%}50%{height:100%}100%{height:45%}}.nv-notes{position:absolute;inset:0;pointer-events:none}.nv-notes svg{position:absolute;left:50%;top:50%;width:13px;height:13px;opacity:0}.nv-notes svg:nth-child(1){color:var(--cyan)}.nv-notes svg:nth-child(2){color:var(--gold);width:15px;height:15px}.nv-notes svg:nth-child(3){color:var(--violet)}@keyframes nvNote{0%{opacity:0;transform:translate(var(--x0),4px) scale(.6) rotate(0)}20%{opacity:1}100%{opacity:0;transform:translate(var(--x1),-34px) scale(1.05) rotate(var(--r))}}.nv-notes svg:nth-child(1){--x0:-22px;--x1:-34px;--r:-18deg}.nv-notes svg:nth-child(2){--x0:-4px;--x1:2px;--r:12deg}.nv-notes svg:nth-child(3){--x0:12px;--x1:26px;--r:20deg}.nv-np{position:absolute;top:calc(100% + 12px);left:50%;display:flex;align-items:center;gap:14px;padding:10px 18px 10px 10px;border-radius:14px;background:rgba(13,19,38,.97);border:1px solid rgba(255,214,107,.35);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 24px rgba(255,138,92,.12);white-space:nowrap;width:max-content;opacity:0;visibility:hidden;transform:translate(-50%,-6px);transition:opacity .2s ease,transform .25s ease,visibility 0s .25s;pointer-events:none;text-align:left}.nv-np::before{content:"";position:absolute;top:-6px;left:50%;width:10px;height:10px;background:inherit;border-left:1px solid rgba(255,214,107,.35);border-top:1px solid rgba(255,214,107,.35);transform:translateX(-50%) rotate(45deg)}.nv-np img{width:48px;height:48px;flex:0 0 48px;border-radius:8px;object-fit:cover;box-shadow:0 0 0 1px rgba(244,238,225,.14),0 4px 12px rgba(0,0,0,.35)}.nv-np small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--orange-t)}.nv-np strong{display:block;margin:2px 0 1px;font-size:13.5px;color:var(--cream)}.nv-np em{display:block;font-style:normal;font-size:11.5px;color:var(--soft)}.nav .nv-swag:hover,.nav .nv-swag:focus-visible{border-style:solid;border-color:var(--gold);color:var(--cream);box-shadow:0 0 18px rgba(255,214,107,.18)}.nv-swag:hover .nv-eq,.nv-swag:focus-visible .nv-eq{width:18px;opacity:1}.nv-swag:hover .nv-eq i,.nv-swag:focus-visible .nv-eq i{animation-play-state:running}.nv-swag:hover .nv-notes svg,.nv-swag:focus-visible .nv-notes svg{animation:nvNote 1.6s ease-out infinite}.nv-swag:hover .nv-notes svg:nth-child(2),.nv-swag:focus-visible .nv-notes svg:nth-child(2){animation-delay:.5s}.nv-swag:hover .nv-notes svg:nth-child(3),.nv-swag:focus-visible .nv-notes svg:nth-child(3){animation-delay:1s}.nv-swag:hover .nv-np,.nv-swag:focus-visible .nv-np{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .2s ease,transform .25s ease,visibility 0s}@media (hover:none){.nv-np,.nv-notes{display:none}}@media (prefers-reduced-motion:reduce){.nv-eq i,.nv-swag:hover .nv-notes svg{animation:none!important}.nv-notes{display:none}}.nav a[aria-current="page"]{color:var(--cream);border-style:solid;border-color:var(--orange-t);background:rgba(255,91,31,.1)}
 .top-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
-@media (max-width:1600px){.nav a b{display:none}.nav a{padding:0 9px}}
+.nav a b{display:none}.nav a{padding:0 9px}
+@media (max-width:1279px){.nav{gap:3px}.nav a{padding:0 7px;font-size:12.5px}}
+@media (max-width:1199px){.nav{gap:2px}.nav a{padding:0 6px;font-size:12px}}
 @media (max-width:1240px){.top-actions .partner{display:none}}
 .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:999px;border:1px solid var(--line2);background:transparent;cursor:pointer}
 .icon-btn svg{width:20px;height:20px}
@@ -808,7 +811,57 @@ footer{position:relative;z-index:2;background:linear-gradient(180deg,#070A14 0%,
 .swtab:hover{color:var(--cream);border-color:var(--cream)}
 .swtab[aria-selected="true"]{border-style:solid;border-color:var(--orange-t);background:rgba(255,91,31,.12);color:var(--cream)}
 #sw-music .music{margin-top:clamp(28px,4vw,48px)}
-@media (max-width:640px){.swtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.swtab{flex-direction:column;justify-content:center;gap:2px;min-height:64px;padding:8px 6px;border-radius:16px;font-size:12.5px;line-height:1.25;text-align:center}}
+@media (max-width:640px){.swtabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.swtab{flex-direction:column;justify-content:center;gap:2px;min-height:64px;padding:8px 6px;border-radius:16px;font-size:12.5px;line-height:1.25;text-align:center}}
+/* ---------- Student perks (Swag tab 04) ---------- */
+.sp-count{display:flex;flex-wrap:wrap;gap:28px;margin-top:22px}
+.sp-count b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(28px,3.4vw,44px);line-height:1;letter-spacing:-.02em;color:var(--cream)}
+.sp-count span{font-size:14px;color:var(--muted)}
+.sp-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(22px,3vw,34px)}
+.sp-step{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:var(--r-md);background:var(--deep);border:1px solid var(--line);min-width:0}
+.sp-step .n{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:var(--cream);color:var(--ink);font-family:var(--mono);font-weight:800;margin-bottom:6px}
+.sp-step b{font-family:var(--display);font-size:18px;line-height:1.25;color:var(--cream)}
+.sp-step p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.sp-step a{margin-top:8px;color:var(--orange-t);font-weight:700;text-decoration:none}
+.sp-step a:hover{text-decoration:underline}
+.sp-step.due{border-color:rgba(255,214,107,.55)}
+.sp-step.due .n{background:var(--gold)}
+@media (max-width:860px){.sp-steps{grid-template-columns:1fr;gap:10px}.sp-step{padding:16px 18px}}
+.sp-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:clamp(28px,4vw,44px)}
+.sp-bar input{flex:1 1 260px;min-height:48px;font:16px var(--body);color:var(--cream);background:rgba(13,19,38,.88);border:1px solid var(--line2);border-radius:999px;padding:0 20px}
+.sp-bar input::placeholder{color:var(--muted)}
+.sp-bar input:focus-visible,.sp-chip:focus-visible{outline:2px solid var(--orange-t);outline-offset:2px}
+.sp-chips{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%}
+.sp-chip{flex:none;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px dashed rgba(244,238,225,.3);background:transparent;color:var(--soft);font:700 14px var(--body);cursor:pointer}
+.sp-chip:hover{color:var(--cream);border-color:var(--cream)}
+.sp-chip[aria-pressed="true"]{border-style:solid;border-color:var(--orange-t);background:rgba(255,91,31,.12);color:var(--cream)}
+.sp-cat{margin-top:clamp(30px,4vw,48px)}
+.sp-cat h2{font-family:var(--display);font-weight:800;font-size:clamp(22px,2.6vw,32px);line-height:1.1;letter-spacing:-.02em;margin:0 0 4px}
+.sp-cat>p{margin:0 0 16px;color:var(--muted);font-size:15px}
+.sp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sp-card{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:var(--r-md);background:var(--deep);border:1px solid var(--line);min-width:0;transition:border-color .2s ease,transform .15s ease}
+.sp-card:hover{border-color:var(--line2);transform:translateY(-2px)}
+.sp-card h3{margin:0;font-family:var(--body);font-weight:700;font-size:18px;line-height:1.25;color:var(--cream)}
+.sp-card .o{margin:0;color:var(--soft);font-size:15px;flex:1}
+.sp-card .v{font-size:13px;color:var(--muted)}
+.sp-card .btn{align-self:flex-start;margin-top:6px}
+.sp-tag{align-self:flex-start;padding:5px 9px;border-radius:999px;border:1px solid currentColor;color:var(--gold);font-family:var(--mono);font-weight:800;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.sp-off{align-self:flex-start;margin-top:6px;padding:10px 14px;border-radius:999px;border:1px dashed var(--line2);color:var(--muted);font-size:14px}
+.sp-empty{display:none;padding:40px 0;text-align:center;color:var(--muted)}
+.sp-sign p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.sp-cat.top{padding:22px;border-radius:var(--r-lg);border:1.5px solid rgba(255,214,107,.45);background:linear-gradient(135deg,rgba(255,214,107,.08),rgba(255,91,31,.06))}
+.sp-bonus{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin:8px 0 0;padding:24px 26px;border-radius:var(--r-md);background:var(--deep);border:1.5px dashed var(--gold)}
+.sp-bonus>div{flex:1 1 420px;min-width:0}
+.sp-bonus .eyebrow{color:var(--gold)}
+.sp-bonus h2{font:800 clamp(22px,2.6vw,30px)/1.1 var(--display);letter-spacing:-.02em;margin:8px 0;color:var(--cream)}
+.sp-bonus p{margin:0;color:var(--soft);font-size:15px;max-width:64ch}
+.sp-note{margin-top:clamp(30px,4vw,48px);padding:20px 22px;border-radius:var(--r-md);background:var(--deep);border:1px solid var(--line);color:var(--soft);font-size:15px;max-width:860px}
+.sp-note+.sp-note{margin-top:14px}
+.sp-note b{color:var(--cream)}
+.sp-note summary{cursor:pointer;font-weight:700;color:var(--cream)}
+.sp-note ul{margin:12px 0 0;padding-left:20px;display:grid;gap:6px}
+@media (prefers-reduced-motion:reduce){.sp-card,.sp-card:hover{transition:none;transform:none}}
+@media (max-width:860px){.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.sp-grid{grid-template-columns:1fr}}
 /* ---------- TecHacks FX ---------- */
 .fx-hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .fx-hero .copy{display:flex;flex-direction:column;gap:18px;min-width:0}
@@ -951,7 +1004,8 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
       <a href="#prizes" data-h="tap"><b style="color:var(--gold)">03</b>Prizes</a>
       <a href="#arcade" data-h="tap"><b style="color:var(--peach)">04</b>Arcade</a>
       <a href="#crew" data-h="tap"><b style="color:var(--blue)">05</b>Crew</a>
-      <a href="#music" class="nv-swag" data-v="swag" data-h="tap" aria-label="Swag: official music album, digital swag and Chrome extension"><b style="color:var(--cyan)">07</b>Swag<span class="nv-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="nv-notes" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 3v10.6A3.5 3.5 0 1 0 11 17V7h6V3z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 4v10.4A3.2 3.2 0 1 0 10 17.4V8l10-2.2v6.6A3.2 3.2 0 1 0 22 15.4V2z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 3v10.6A3.5 3.5 0 1 0 11 17V7h6V3z"/></svg></span><span class="nv-np" aria-hidden="true"><img src="img/music/album.webp" alt="" width="48" height="48" loading="lazy"><span><small>● NOW PLAYING</small><strong>TecHacks Musicals</strong><em>Official hackathon album</em></span></span></a>
+      <a href="#music" class="nv-swag" data-v="swag" data-h="tap" aria-label="Swag: official music album, digital swag, Chrome extension and student perks"><b style="color:var(--cyan)">07</b>Swag<span class="nv-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="nv-notes" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 3v10.6A3.5 3.5 0 1 0 11 17V7h6V3z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 4v10.4A3.2 3.2 0 1 0 10 17.4V8l10-2.2v6.6A3.2 3.2 0 1 0 22 15.4V2z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 3v10.6A3.5 3.5 0 1 0 11 17V7h6V3z"/></svg></span><span class="nv-np" aria-hidden="true"><img src="img/music/album.webp" alt="" width="48" height="48" loading="lazy"><span><small>● NOW PLAYING</small><strong>TecHacks Musicals</strong><em>Official hackathon album</em></span></span></a>
+      <a href="#perks" class="nv-perks" data-h="tap" aria-label="Student perks: free tools, credits and discounts"><b style="color:var(--gold)">09</b>Perks</a>
       <a href="#faq" data-h="tap"><b style="color:var(--orange-t)">06</b>FAQ</a>
       <a href="#brand" data-h="tap"><b style="color:var(--violet)">08</b>Brand</a>
       <a href="#sponsors" data-h="tap"><b style="color:var(--gold)">10</b>Partners</a>
@@ -1035,6 +1089,7 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
       <a class="door c2 tilt" href="#arcade" data-h="tap"><div class="art"><img src="img/rocket2.webp" alt="" width="500" height="548"></div><span class="tag">ARCADE</span><b>Play Bear Launch</b><span class="muted">Catch stars, grab fuel, dodge asteroids.</span><span class="go">Play now <span aria-hidden="true">→</span></span></a>
       <a class="door c3 tilt" href="#board" data-h="tap"><div class="art"><img src="img/laptop.webp" alt="" width="500" height="298"></div><span class="tag">BOARDING</span><b>Register your crew</b><span class="muted">Three steps to your seat. Free to join.</span><span class="go">Board now <span aria-hidden="true">→</span></span></a>
     </div>
+    <div class="next sp-sign"><div><b>Before you board: claim your free student perks.</b><p>83 free tools, AI and cloud credits, courses and student flight fares, all in one place.</p></div><div class="cta-row"><a class="btn primary" href="#perks" data-h="launch">See student perks <span class="arrow" aria-hidden="true">→</span></a></div></div>
   </div></div>
 
   <div class="sec" style="padding-top:0"><div class="wrap">
@@ -1288,10 +1343,11 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
 <!-- ======================= FAQ ======================= -->
 <!-- ======================= SWAG ======================= -->
 <section class="view stars-bg" id="swag" data-title="Digital swag · TecHacks 5.0 Hackathon" aria-labelledby="sw-h" hidden>
-  <div class="wrap"><div class="swtabs" role="tablist" aria-label="Digital swag sections">
+  <div class="wrap"><div class="swtabs" role="tablist" aria-label="Swag sections">
     <a class="swtab" role="tab" id="swt-music" data-k="music" href="#music" aria-controls="sw-music" aria-selected="false" data-h="select"><b>01</b>Official Hackathon Music Album</a>
     <a class="swtab" role="tab" id="swt-swag" data-k="swag" href="#swag" aria-controls="sw-swag" aria-selected="true" data-h="select"><b>02</b>Digital swag</a>
     <a class="swtab" role="tab" id="swt-fx" data-k="fx" href="#fx" aria-controls="sw-fx" aria-selected="false" data-h="select"><b>03</b>TecHacks Official Chrome Extension</a>
+    <a class="swtab" role="tab" id="swt-perks" data-k="perks" href="#perks" aria-controls="sw-perks" aria-selected="false" data-h="select"><b>04</b>Student perks</a>
   </div></div>
 <div class="swpanel" id="sw-swag" role="tabpanel" aria-labelledby="swt-swag">
   <div class="page-hero"><div class="wrap">
@@ -1402,6 +1458,30 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
   </div>
 </div>
   <div class="pagepad"></div>
+<div class="swpanel" id="sw-perks" role="tabpanel" aria-labelledby="swt-perks" hidden>
+  <div class="page-hero"><div class="wrap">
+    <p class="eyebrow">07 · Student perks · Free with your student ID</p>
+    <h1 class="h1 page" id="sp-h">Your student ID <span class="holo">unlocks a lot.</span></h1>
+    <p class="lead">Free tools, API credits, cloud hosting and courses you can claim as a student. Set them up before 15 January so you're ready to build on hack day.</p>
+    <div class="sp-count"><div><b id="spN">0</b><span>student offers</span></div><div><b id="spC">0</b><span>categories</span></div><div><b>1</b><span>pack to start with</span></div></div>
+  </div></div>
+  <div class="wrap">
+    <div class="sp-steps">
+      <div class="sp-step"><span class="n">1</span><b>Keep your college email and ID handy.</b><p>Most offers check you're a student through your college email or a photo of your student ID card.</p></div>
+      <div class="sp-step"><span class="n">2</span><b>Get the GitHub Student Pack.</b><p>One approval unlocks Copilot, Heroku, Datadog, Arduino Cloud, domains and dozens more offers below.</p><a href="https://education.github.com/pack" target="_blank" rel="noopener" data-h="tap">Apply at education.github.com →</a></div>
+      <div class="sp-step due"><span class="n">3</span><b>Claim Google AI Plus by 31 Dec 2026.</b><p>One year free for college students in India, but only if you sign up before the deadline.</p><a href="https://one.google.com/intl/en_in/about/articles/google-ai-for-students/" target="_blank" rel="noopener" data-h="tap">Claim on Google One →</a></div>
+    </div>
+    <div class="sp-bar">
+      <input type="search" id="spQ" placeholder="Search perks: cloud, API, flights, music…" aria-label="Search student perks">
+      <div class="sp-chips" id="spChips" role="toolbar" aria-label="Filter perks by category"></div>
+    </div>
+    <div id="spList"></div>
+    <p class="sp-empty" id="spEmpty">Nothing matches that search. Try another word.</p>
+    <section class="sp-bonus" aria-label="Bonus tool"><div><p class="eyebrow">Bonus · Free for everyone</p><h2>Jellykit.</h2><p>Hundreds of free tools that run in your browser: merge PDFs, edit images, format JSON, convert files and more. Your files are processed on your device, so nothing gets uploaded. Free for everyone, no student ID needed.</p></div><a class="btn primary sm" href="https://jellykit.site/" target="_blank" rel="noopener" data-h="tap">Open Jellykit <span class="arrow" aria-hidden="true">→</span></a></section>
+    <div class="sp-note"><b>Good to know.</b> Offers change, and what you get depends on your country and whether you qualify. Some ask for a card at sign-up and start charging when the free period ends, so set a reminder to cancel if you don't want to pay. Always read the terms on the official page. Links checked on 7 December 2026.</div>
+  </div>
+  <div class="pagepad"></div>
+</div>
 </section>
 
 
@@ -1548,6 +1628,7 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
       </div>
     </div>
     <div class="next"><b>Pass saved? Tell the world.</b><div class="cta-row"><a class="btn primary" href="#sharekit" data-h="launch">Ready-made posts <span class="arrow" aria-hidden="true">→</span></a><a class="btn ghost" href="#swag" data-h="tap">Get the swag</a></div></div>
+    <div class="next sp-sign" style="margin-top:16px"><div><b>Load up before take-off.</b><p>Set up your free student tools and credits now, so you're ready to build on hack day.</p></div><div class="cta-row"><a class="btn primary" href="#perks" data-h="launch">Claim student perks <span class="arrow" aria-hidden="true">→</span></a></div></div>
   </div>
   <div class="pagepad"></div>
 </section>
@@ -1642,7 +1723,7 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
         <h2 class="h2" style="font-size:clamp(28px,4vw,46px)">Thanks for flying TecHacks.</h2>
         <p style="margin:0;color:#3A3F4E">Made with ♥ by <a href="https://linktr.ee/aryan.kaushik" target="_blank" rel="noopener" data-h="tap">Aryan Kaushik</a>.</p>
         <p style="margin:0;color:#3A3F4E;font-family:var(--mono);font-size:13px;letter-spacing:.16em">SINCE 2019 · OFFICIAL MLH MEMBER EVENT</p>
-        <div class="links"><a href="#home">Home</a><a href="#board">Board</a><a href="#tracks">Tracks</a><a href="#schedule">Schedule</a><a href="#prizes">Prizes</a><a href="#crew">Crew</a><a href="#sponsors">Partners</a><a href="#swag">Swag</a><a href="#brand">Brand</a><a href="#faq">FAQ</a></div><div class="socials dark"><a class="soc" href="https://www.instagram.com/techacks.tech/" target="_blank" rel="noopener" aria-label="Instagram @techacks.tech" title="Instagram @techacks.tech" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://x.com/techackstech" target="_blank" rel="noopener" aria-label="X (Twitter) @techackstech" title="X · @techackstech" data-h="tap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4-5.6 6.4H2.2l7.3-8.3L1.8 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.5l11.2 14.5Z"/></svg></a><a class="soc" href="https://www.facebook.com/techacks.tech" target="_blank" rel="noopener" aria-label="Facebook: TecHacks" title="Facebook · techacks.tech" data-h="tap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></svg></a><a class="soc" href="mailto:hi@techacks.tech" aria-label="Email hi@techacks.tech" title="hi@techacks.tech" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a><a class="soc" href="https://discord.gg/87DfB5tvfm" target="_blank" rel="noopener" aria-label="Discord: join the TecHacks server" title="Discord · TecHacks" data-h="tap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.3 5.4A16 16 0 0 0 15.4 4l-.5 1a14.6 14.6 0 0 0-5.8 0l-.5-1a16 16 0 0 0-3.9 1.4C2.2 9.1 1.5 12.7 1.8 16.2a16 16 0 0 0 4.8 2.4l1-1.6c-.6-.2-1.1-.5-1.6-.8l.4-.3a11.4 11.4 0 0 0 11.2 0l.4.3c-.5.3-1 .6-1.6.8l1 1.6a16 16 0 0 0 4.8-2.4c.4-4-.6-7.6-2.9-10.8ZM8.7 14.1c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.8.9 1.7 2c0 1.1-.8 2-1.7 2Zm6.6 0c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.8.9 1.7 2c0 1.1-.7 2-1.7 2Z"/></svg></a><a class="soc" href="https://www.linkedin.com/company/techacks.tech" target="_blank" rel="noopener" aria-label="LinkedIn: TecHacks" title="LinkedIn · TecHacks" data-h="tap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3v12H3zM9 9h2.9v1.7h.1c.4-.8 1.4-1.9 3.2-1.9 3.4 0 4 2.2 4 5.1V21h-3v-6.2c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21H9z"/></svg></a><a class="soc" href="https://open.spotify.com/album/5zfSo6qlM9OT8FxSVFFfll" target="_blank" rel="noopener" aria-label="TecHacks 5.0 album on Spotify" title="Spotify · TecHacks 5.0 album" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7 9.6c3.4-1 7.1-.7 10 1M7.6 12.7c2.7-.8 5.7-.5 8.1.8M8.2 15.6c2.1-.6 4.3-.4 6.1.6"/></svg></a><a class="soc" href="https://music.apple.com/in/album/techacks-5-0/6832277554" target="_blank" rel="noopener" aria-label="TecHacks 5.0 album on Apple Music" title="Apple Music · TecHacks 5.0 album" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 17V6.6L19 4.5V15"/><circle cx="7" cy="17.2" r="2.5" fill="currentColor" stroke="none"/><circle cx="16.5" cy="15.2" r="2.5" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://music.youtube.com/playlist?list=OLAK5uy_m2DXYhYb2CRldok9awy8cjywcD23NM_XE" target="_blank" rel="noopener" aria-label="TecHacks 5.0 album on YouTube Music" title="YouTube Music · TecHacks 5.0 album" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><path d="M10.6 9.6v4.8l4-2.4z" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://linktr.ee/techacks.tech" target="_blank" rel="noopener" aria-label="All our links on Linktree" title="Linktree · techacks.tech" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M4.5 6.5l15 7M19.5 6.5l-15 7"/></svg></a></div>
+        <div class="links"><a href="#home">Home</a><a href="#board">Board</a><a href="#tracks">Tracks</a><a href="#schedule">Schedule</a><a href="#prizes">Prizes</a><a href="#crew">Crew</a><a href="#sponsors">Partners</a><a href="#swag">Swag</a><a href="#perks">Student perks</a><a href="#brand">Brand</a><a href="#faq">FAQ</a></div><div class="socials dark"><a class="soc" href="https://www.instagram.com/techacks.tech/" target="_blank" rel="noopener" aria-label="Instagram @techacks.tech" title="Instagram @techacks.tech" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://x.com/techackstech" target="_blank" rel="noopener" aria-label="X (Twitter) @techackstech" title="X · @techackstech" data-h="tap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4-5.6 6.4H2.2l7.3-8.3L1.8 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.5l11.2 14.5Z"/></svg></a><a class="soc" href="https://www.facebook.com/techacks.tech" target="_blank" rel="noopener" aria-label="Facebook: TecHacks" title="Facebook · techacks.tech" data-h="tap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></svg></a><a class="soc" href="mailto:hi@techacks.tech" aria-label="Email hi@techacks.tech" title="hi@techacks.tech" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a><a class="soc" href="https://discord.gg/87DfB5tvfm" target="_blank" rel="noopener" aria-label="Discord: join the TecHacks server" title="Discord · TecHacks" data-h="tap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.3 5.4A16 16 0 0 0 15.4 4l-.5 1a14.6 14.6 0 0 0-5.8 0l-.5-1a16 16 0 0 0-3.9 1.4C2.2 9.1 1.5 12.7 1.8 16.2a16 16 0 0 0 4.8 2.4l1-1.6c-.6-.2-1.1-.5-1.6-.8l.4-.3a11.4 11.4 0 0 0 11.2 0l.4.3c-.5.3-1 .6-1.6.8l1 1.6a16 16 0 0 0 4.8-2.4c.4-4-.6-7.6-2.9-10.8ZM8.7 14.1c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.8.9 1.7 2c0 1.1-.8 2-1.7 2Zm6.6 0c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.8.9 1.7 2c0 1.1-.7 2-1.7 2Z"/></svg></a><a class="soc" href="https://www.linkedin.com/company/techacks.tech" target="_blank" rel="noopener" aria-label="LinkedIn: TecHacks" title="LinkedIn · TecHacks" data-h="tap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 9h3v12H3zM9 9h2.9v1.7h.1c.4-.8 1.4-1.9 3.2-1.9 3.4 0 4 2.2 4 5.1V21h-3v-6.2c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21H9z"/></svg></a><a class="soc" href="https://open.spotify.com/album/5zfSo6qlM9OT8FxSVFFfll" target="_blank" rel="noopener" aria-label="TecHacks 5.0 album on Spotify" title="Spotify · TecHacks 5.0 album" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7 9.6c3.4-1 7.1-.7 10 1M7.6 12.7c2.7-.8 5.7-.5 8.1.8M8.2 15.6c2.1-.6 4.3-.4 6.1.6"/></svg></a><a class="soc" href="https://music.apple.com/in/album/techacks-5-0/6832277554" target="_blank" rel="noopener" aria-label="TecHacks 5.0 album on Apple Music" title="Apple Music · TecHacks 5.0 album" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 17V6.6L19 4.5V15"/><circle cx="7" cy="17.2" r="2.5" fill="currentColor" stroke="none"/><circle cx="16.5" cy="15.2" r="2.5" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://music.youtube.com/playlist?list=OLAK5uy_m2DXYhYb2CRldok9awy8cjywcD23NM_XE" target="_blank" rel="noopener" aria-label="TecHacks 5.0 album on YouTube Music" title="YouTube Music · TecHacks 5.0 album" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><path d="M10.6 9.6v4.8l4-2.4z" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://linktr.ee/techacks.tech" target="_blank" rel="noopener" aria-label="All our links on Linktree" title="Linktree · techacks.tech" data-h="tap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M4.5 6.5l15 7M19.5 6.5l-15 7"/></svg></a></div>
         <div class="footmail"><span class="fm-k">HELLO</span><a class="fm-v" href="mailto:hi@techacks.tech" data-h="tap">hi@<wbr>techacks.tech</a><button class="btn ink sm" type="button" data-copy="hi@techacks.tech" data-h="success" aria-label="Copy hi@techacks.tech">Copy</button><span class="fm-k">PARTNERS</span><a class="fm-v" href="mailto:partnerships@techacks.tech" data-h="tap">partnerships@<wbr>techacks.tech</a><button class="btn ink sm" type="button" data-copy="partnerships@techacks.tech" data-h="success" aria-label="Copy partnerships@techacks.tech">Copy</button></div>
       </div>
       <div class="r">
@@ -1668,7 +1749,8 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
   <a href="#schedule" data-h="tap"><b>02</b>Schedule <small>FLIGHT PLAN</small></a>
   <a href="#prizes" data-h="tap"><b>03</b>Prizes <small>PRIZE POOL</small></a>
   <a href="#crew" data-h="tap"><b>05</b>Crew <small>THE PEOPLE</small></a>
-  <a href="#music" data-v="swag" data-h="tap"><b>07</b>Swag <small>MUSIC ALBUM · DIGITAL SWAG · FX</small></a>
+  <a href="#music" data-v="swag" data-h="tap"><b>07</b>Swag <small>MUSIC · SWAG · FX · STUDENT PERKS</small></a>
+  <a href="#perks" data-h="tap"><b>09</b>Perks <small>FREE STUDENT TOOLS · CREDITS</small></a>
   <a href="#brand" data-h="tap"><b>08</b>Brand <small>GUIDELINES · LOGOS · SHARE KIT</small></a>
   <a href="#sponsors" data-h="tap"><b>10</b>Partners <small>SPONSORS · BECOME ONE</small></a>
   <a href="#home" data-legacy="1" data-h="tap"><b>★</b>Legacy <small>SINCE 2019</small></a>
@@ -1750,7 +1832,7 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
   const FAQ = [
     ['The basics', [['What is TecHacks 5.0?', 'A high-intensity hackathon where participants come together to build technology-driven solutions to real-world problems. You think, create, collaborate and turn ideas into working solutions.'], ['When is it?', '15 and 16 January 2027.'], ['What is the format?', 'One 24-hour offline hackathon, fully in person at Chitkara University, Punjab. There is no online round.'], ['How long is it?', '24 hours, non-stop, from 15 to 16 January 2027.'], ['Which tracks can we build in?', 'GovTech, Robotics & IoT, AI Agents, Healthcare, Agriculture & Sustainability, Cybersecurity and Open Innovation.']]],
     ['Joining', [['Who can participate?', 'Anyone aged 18 or over, students and working professionals alike. We look for self-starters with real enthusiasm who come to build: honest work, no shortcuts, no fluff.'], ['How big can a team be?', 'Crews of 2 to 4 members.'], ['I don’t have a team. Can I still join?', 'Yes. Find teammates on our Discord (discord.gg/87DfB5tvfm) or at check-in, pitch your skills and brainstorm together.'], ['Is there a registration fee?', 'No. There is no registration fee. TecHacks 5.0 is free for every hacker.'], ['How do I apply?', 'Registrations are open until 10 January 2027. Apply with Devfolio at techacks05.devfolio.co (the button is on the Board page). Once your crew is approved, you are good to go.', 'FORM LINK']]],
-    ['On the day', [['What should I bring?', 'Your laptop, charger, any hardware or software your build needs, an extension board if you have several devices, and a valid ID for verification.'], ['Will food and a place to rest be provided?', 'Yes. Meals and a place to rest are provided on campus for the full 24 hours.'], ['Is travel covered?', 'No. We are not able to support travel or travel costs, so please plan your own way to Chitkara University. Chandigarh is the nearest city.'], ['Will hardware be provided?', 'No. TecHacks will not provide hardware, so bring what your build needs. Only sponsored kits will be available. Please write to us at hi@techacks.tech to confirm before you plan around one.'], ['What is the prize pool?', '₹60,000 in cash: ₹30,000 for the winners, ₹20,000 for the 1st runner-up and ₹10,000 for the 2nd runner-up, plus prizes from our partners. Plus four side awards: Best First Flight, Best All-Girls Flight Crew, Mission Control’s Favourite and Best Space Correspondent. Every crew gets certificates and exclusive goodies.'], ['Will participants receive certificates?', 'Yes, as recognition for completing the hackathon journey.']]],
+    ['On the day', [['What should I bring?', 'Your laptop, charger, any hardware or software your build needs, an extension board if you have several devices, and a valid ID for verification.'], ['Will food and a place to rest be provided?', 'Yes. Meals and a place to rest are provided on campus for the full 24 hours.'], ['Is travel covered?', 'No. We are not able to support travel or travel costs, so please plan your own way to Chitkara University. Chandigarh is the nearest city. Tip: IndiGo and Air India both give students 10% off, listed on our Student perks page.'], ['Do I get any free tools as a student?', 'Yes. Our Student perks page (techacks.tech/perks, or Swag → Student perks) lists 80+ free tools, AI and cloud credits, courses and student discounts. Set them up before 15 January so you are ready to build.'], ['Will hardware be provided?', 'No. TecHacks will not provide hardware, so bring what your build needs. Only sponsored kits will be available. Please write to us at hi@techacks.tech to confirm before you plan around one.'], ['What is the prize pool?', '₹60,000 in cash: ₹30,000 for the winners, ₹20,000 for the 1st runner-up and ₹10,000 for the 2nd runner-up, plus prizes from our partners. Plus four side awards: Best First Flight, Best All-Girls Flight Crew, Mission Control’s Favourite and Best Space Correspondent. Every crew gets certificates and exclusive goodies.'], ['Will participants receive certificates?', 'Yes, as recognition for completing the hackathon journey.']]],
     ['Fair play', [['Can I reuse code or look things up?', 'Learn freely: ask questions, read docs, look at examples. Your project itself must be built during the hackathon, and be honest about any libraries, templates or AI tools you use.'], ['Is there a Code of Conduct?', 'Yes. Every participant, mentor, sponsor and organiser agrees to ours, which you can download below. TecHacks 5.0 is an MLH Member Event, so the MLH Code of Conduct applies too. To report a concern, tell any organiser or write to our reporting contact, Amit Pandey, at amitk.pandey20@gmail.com. You can also reach MLH at incidents@mlh.io or +91 000 80004 02492 (Asia-Pacific), anonymously if you prefer.', '', ['Read the MLH Code of Conduct →', 'https://github.com/MLH/mlh-policies/blob/main/code-of-conduct.md']]]]
   ];
   const SP_FAQ = [['How can we be part of TecHacks 5.0?', 'Write to us with what you want to get out of it. We’ll set up a short call and plan it together.'], ['Can we support in kind?', 'Yes. Hardware, cloud credits, food, swag and venue support are all welcome.'], ['Can we set our own challenge?', 'Yes. We can shape a problem statement and an award around your product or field with you.'], ['Can our team mentor or judge?', 'Yes. Mentors and judges join the crews on campus.'], ['What happens after the event?', 'We share a short recap of the event and the part you played in it.', 'CONFIRM']];
@@ -1895,16 +1977,139 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
     if (id === 'schedule') buildCal();
     return true;
   }
+  /* ================= student perks (Swag tab 04) ================= */
+  const Perks = (() => {
+    const PACK = 'https://education.github.com/pack';
+    const CATS=[
+     ['gh','GitHub Student Developer Pack','Apply once at education.github.com, then claim each of these for free.'],
+     ['ai','AI and coding tools','Assistants, IDEs and dev tools for building faster.'],
+     ['api','APIs and cloud credits','Free API tiers and starter credits to build your hack. Most need no student ID.'],
+     ['design','Design and productivity','Design, docs, 3D and team tools.'],
+     ['learn','Courses and certifications','Level up before and after the hackathon.'],
+ ['life','Travel, music and gadgets','Fly to the hackathon for less, plus student pricing on music and devices.'],
+    ];
+    // [category, name, offer, how to claim, url, tag]
+    const P=[
+     ['ai','Google AI Plus','1 year free for college students in India: Gemini, higher limits and 400 GB storage.','Google One student offer','https://one.google.com/intl/en_in/about/articles/google-ai-for-students/','Ends 31 Dec'],
+     ['ai','Google AI Pro + YouTube Premium','Student bundle at up to 70% off.','Google One student offer','https://one.google.com/intl/en_in/about/articles/google-ai-for-students/'],
+     ['gh','GitHub Student Developer Pack','Free. Unlocks many of the offers on this page.','GitHub Education','https://education.github.com/pack','Start here'],
+     ['gh','GitHub Copilot','Free Copilot for verified students.','GitHub Education','https://github.com/education/students'],
+     ['gh','JetBrains All Products Pack','Free licences for IntelliJ IDEA, PyCharm, WebStorm and the rest.','JetBrains education','https://www.jetbrains.com/academy/student-pack/'],
+     ['gh','GitHub Codespaces','Extra free usage with GitHub Pro.','GitHub Student Pack',PACK],
+     ['gh','Clerk Pro','Pro plan free for as long as you have GitHub student status.','GitHub Student Pack','https://clerk.com/github-student-developer-pack'],
+     ['gh','Termius Pro','SSH client, free while you\'re a student.','GitHub Student Pack','https://termius.com/education'],
+     ['ai','Raycast Pro','50% off Pro for verified students.','Form linked in Raycast FAQ','https://www.raycast.com/faq'],
+     ['ai','Zed Student','AI code editor: Zed Pro free for 1 year, with $10 a month in AI credits.','Zed for Education','https://zed.dev/education','New'],
+     ['ai','Kiro for Students','AI coding agent free for 1 year (1,000 credits a month). Only at listed universities.','Kiro students page','https://kiro.dev/students/','Check your college'],
+     ['ai','Lovable','50% off Pro for up to 12 months. Claim while you\'re still on the free plan.','Lovable for Students','https://lovable.dev/students','New'],
+     ['ai','Perplexity Education Pro','Perplexity Pro at $10 a month (50% off).','Verify with SheerID on desktop','https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro'],
+     ['gh','Microsoft Azure','$100 credit plus free services. 18+.','Azure for Students','https://azure.microsoft.com/en-us/free/students/'],
+     ['gh','Heroku','$13 a month in credits for 24 months. Card needed.','GitHub Student Pack','https://www.heroku.com/github-students'],
+     ['gh','MongoDB Atlas','$50 credit plus a free certification.','MongoDB for Students','https://www.mongodb.com/students'],
+     ['api','AWS Educate','Free cloud labs and learning.','AWS Educate','https://aws.amazon.com/education/awseducate/'],
+     ['gh','Datadog Pro','Monitoring free for up to 2 years while you\'re a student.','GitHub Student Pack','https://studentpack.datadoghq.com/'],
+     ['gh','Testmail Essential','Free email-testing plan.','GitHub Student Pack',PACK],
+     ['gh','Stripe','$25 in fee credits.','GitHub Student Pack',PACK],
+     ['gh','Namecheap','Free .me domain and SSL for 1 year.','Namecheap Education','https://nc.me/'],
+     ['gh','Name.com','Free domain on eligible extensions.','GitHub Student Pack',PACK],
+     ['gh','.TECH domain','One .tech domain free for 1 year.','GitHub Student Pack',PACK],
+     ['gh','Appwrite','Education plan: 2 projects with Pro-level limits. Auth, database, storage.','GitHub Student Pack',PACK],
+     ['gh','New Relic','Full observability free for students (up to 2 years).','GitHub Student Pack','https://docs.newrelic.com/docs/accounts/accounts-billing/account-setup/student-program'],
+     ['gh','Sentry','Error and performance monitoring student plan for 1 year.','GitHub Student Pack',PACK],
+     ['gh','Doppler','Secrets manager: Team plan free while you\'re a student.','GitHub Student Pack',PACK],
+     ['gh','LocalStack','Free licence for its AWS emulator: test cloud apps without a bill.','GitHub Student Pack',PACK],
+     ['gh','BrowserStack','Automate Mobile plan free for 1 year.','GitHub Student Pack',PACK],
+     ['gh','LambdaTest','Live cross-browser testing plan free for 1 year.','GitHub Student Pack',PACK],
+     ['gh','Deepnote','Team plan for data notebooks, free while you\'re a student.','GitHub Student Pack',PACK],
+     ['gh','Arduino Cloud','6 months free, plus discounts on selected Arduino hardware.','GitHub Student Pack',PACK],
+     ['gh','Adafruit IO+','1 year free, plus discounts on selected hardware.','GitHub Student Pack',PACK],
+     ['design','Figma Education','Premium features free.','Figma for Education','https://www.figma.com/education/'],
+     ['design','Notion Plus','Free Plus plan for your workspace, plus 50% off Notion AI.','Notion for Education','https://www.notion.com/product/notion-for-education'],
+     ['design','Microsoft Office 365 A1','Free Word, Excel, PowerPoint and more.','Microsoft Education','https://www.microsoft.com/en-us/education/products/office'],
+     ['design','Autodesk Education','Free educational licences: Fusion, AutoCAD, Maya and more.','Autodesk Education','https://www.autodesk.com/education/edu-software/overview'],
+     ['design','Unity Student','Free Unity Pro Editor, asset bundle and Odin licence.','Unity Student plan','https://unity.com/products/unity-student'],
+     ['design','Sketch','Education licence.','Sketch for Education','https://www.sketch.com/education/'],
+     ['design','Miro','Education plan for whiteboards.','Miro for Education','https://miro.com/education/'],
+     ['gh','1Password','Password manager free for 2 years.','GitHub Student Pack',PACK],
+     ['design','Adobe Creative Cloud','Student and teacher pricing in India; free through eligible colleges.','Adobe Creative Cloud for students','https://www.adobe.com/in/education/students/creativecloud.html'],
+     ['gh','Icons8','3 months free: icons, photos, illustrations and music.','GitHub Student Pack',PACK],
+     ['gh','Bootstrap Studio','Free licence while you\'re a student.','GitHub Student Pack',PACK],
+     ['gh','Frontend Masters','6 months free.','GitHub Student Pack',PACK],
+     ['gh','Educative','6 months free: 70+ courses.','GitHub Student Pack',PACK],
+     ['gh','DataCamp','3 months free.','GitHub Student Pack',PACK],
+     ['gh','Codédex Club','1 month of Codédex Club free.','GitHub Student Pack','https://www.codedex.io/github-students'],
+     ['learn','SAP Learning Hub','Student edition free, with two certification exam attempts.','SAP Learning Hub, student edition','https://learning.sap.com/helpcenter/learninghub-student-edition'],
+     ['learn','IBM SkillsBuild','Free courses and digital credentials.','IBM SkillsBuild','https://skillsbuild.org/'],
+     ['learn','Hack The Box Academy','Discounted student subscription.','Sign up with your college email','https://help.hackthebox.com/en/articles/13465244-getting-the-student-subscription'],
+     ['learn','TryHackMe','Student discount on Premium.','TryHackMe pricing','https://tryhackme.com/pricing'],
+     ['gh','Boot.dev','3 months of the full backend-dev membership.','GitHub Student Pack',PACK],
+     ['gh','Scrimba','1 month of Pro courses and coding challenges.','GitHub Student Pack',PACK],
+     ['learn','Wolfram|Alpha Pro','Student pricing on step-by-step maths and science.','Wolfram offers','https://www.wolfram.com/promotions-discounts-offers/'],
+     ['api','Sarvam AI','₹100 free credits on sign-up. Indian-language speech, translation and chat APIs.','Sarvam pricing and credits','https://docs.sarvam.ai/api/getting-started/pricing','Made in India'],
+     ['api','Gemini API (Google AI Studio)','Free tier on selected models. No card or billing account needed.','Google AI Studio','https://aistudio.google.com/'],
+     ['api','Groq','Free tier with no card: very fast open models and Whisper speech-to-text.','Groq console','https://console.groq.com/'],
+     ['api','OpenRouter','Dozens of free models behind one OpenAI-style API.','OpenRouter free models','https://openrouter.ai/collections/free-models'],
+     ['api','Mistral','Free API mode with no card. Your requests may be used for training unless you opt out.','Mistral console','https://console.mistral.ai/'],
+     ['api','Deepgram','$200 free credit, no card: speech-to-text, text-to-speech and voice agents.','Deepgram sign-up','https://console.deepgram.com/signup'],
+     ['api','Google Cloud','$300 credit for 90 days for new users, plus 20+ always-free products. Card needed to verify.','Google Cloud free trial','https://cloud.google.com/free'],
+     ['api','Oracle Cloud','Always Free VMs and database, plus $300 credit for 30 days. Card needed to verify.','Oracle Cloud Free Tier','https://www.oracle.com/cloud/free/'],
+     ['api','Google Maps Platform','Up to 10,000 free calls a month per API (Essentials tier).','Maps Platform pricing','https://mapsplatform.google.com/pricing/'],
+     ['api','Supabase','Free Postgres, auth and storage: 2 projects, 500 MB database. Pauses after a week idle.','Supabase pricing','https://supabase.com/pricing'],
+     ['api','Neon','Free serverless Postgres: up to 100 projects, no card.','Neon pricing','https://neon.com/pricing'],
+     ['api','Firebase','Spark plan: auth, database and hosting free, no payment method needed.','Firebase pricing','https://firebase.google.com/pricing'],
+     ['api','Vercel','Free Hobby plan to deploy your frontend (personal, non-commercial use).','Vercel pricing','https://vercel.com/pricing'],
+     ['api','Cloudflare Workers','100,000 free requests a day, plus free KV, D1 and R2 storage.','Cloudflare Workers','https://workers.cloudflare.com/'],
+ ['gh','GitKraken Pro','Git client: Pro free for 6 months, then up to 80% off while you\'re a student.','GitHub Student Pack','https://www.gitkraken.com/github-student-developer-pack-bundle'],
+ ['api','Kaggle Notebooks','Free GPU (P100 or 2× T4) and TPU notebooks with 12-hour sessions. Your weekly quota shows in settings.','Kaggle','https://www.kaggle.com/docs/notebooks'],
+ ['api','Red Hat Enterprise Linux','No-cost Developer Subscription: RHEL on up to 16 machines, for individuals.','Red Hat Developer','https://developers.redhat.com/articles/faqs-no-cost-red-hat-enterprise-linux'],
+ ['design','Airtable','6 to 24 months free for college students, based on your graduation date.','Airtable student plan','https://support.airtable.com/docs/nonprofit-and-educational-plans-faqs'],
+ ['design','Obsidian','Notes app is free for everyone. Students get 40% off Sync and Publish.','Apply with your college email','https://obsidian.md/help/discounts'],
+ ['design','Loom','Screen recording: up to 50% off paid plans for students 16+ with a college email.','Loom education discount','https://support.atlassian.com/loom/docs/loom-education-discount-verification/'],
+ ['learn','Microsoft Learn Student Ambassadors','Free to join: Microsoft 365, Visual Studio Enterprise and $150 a month in Azure credits.','Register at StudentAmbassadors.com','https://learn.microsoft.com/training/student-hub/become-a-student-ambassador'],
+ ['learn','edX','Audit most courses for free: all the lessons, without graded work or a certificate.','edX audit track','https://support.edx.org/hc/en-us/articles/1500003964681-What-is-the-audit-track'],
+ ['life','IndiGo Student Fare','Up to 10% off domestic base fares, 10 kg extra baggage and no change fee. Book 7+ days ahead.','Choose Student Fare on goindigo.in','https://www.goindigo.in/add-on-services/student-discount.html','Travel'],
+ ['life','Air India Student Offer','Flat 10% off base fare, 10 kg extra domestic baggage and one free date change.','Choose Student under Concession Type','https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html','Travel'],
+ ['life','Spotify Premium Student','₹69 for your first 2 months, then ₹69 a month.','Spotify Student','https://www.spotify.com/in-en/student/'],
+ ['life','Apple Music Student','₹69 a month with Apple TV included, first month free. Up to 4 years.','Apple Music','https://www.apple.com/in/apple-music/'],
+ ['life','Apple Education Store','Education pricing on Mac and iPad for college students in India.','Apple Store for Education','https://www.apple.com/in-edu/store'],
+ ['life','Samsung Student Store','Up to 10% extra off Galaxy phones, tablets and laptops.','Verify with your college email or ID','https://www.samsung.com/in/multistore/campus/smartphones'],
+    ];
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const TOP = ['GitHub Student Developer Pack','Google AI Plus','Gemini API (Google AI Studio)','Kaggle Notebooks','IndiGo Student Fare'];
+    let cat = 'all', ready = false;
+    const card = ([, n, o, v, u, t]) => '<article class="sp-card">' + (t && u ? '<span class="sp-tag">' + esc(t) + '</span>' : '') + '<h3>' + esc(n) + '</h3><p class="o">' + esc(o) + '</p><span class="v">' + esc(v) + '</span>' + (u ? '<a class="btn primary sm" href="' + esc(u) + '" target="_blank" rel="noopener" data-h="tap">Claim <span class="arrow" aria-hidden="true">→</span></a>' : '<span class="sp-off">No link: ask on campus</span>') + '</article>';
+    function draw() {
+      const q = $('#spQ').value.trim().toLowerCase(); let total = 0;
+      const top = (cat === 'all' && !q) ? '<section class="sp-cat top"><h2>Claim these 5 first.</h2><p>The quickest wins before hack day. Everything else is below.</p><div class="sp-grid">' + TOP.map((n) => P.find((p) => p[1] === n)).filter(Boolean).map(card).join('') + '</div></section>' : '';
+      $('#spList').innerHTML = top + CATS.filter((c) => cat === 'all' || c[0] === cat).map((c) => {
+        const items = P.filter((p) => p[0] === c[0] && (!q || (p[1] + ' ' + p[2] + ' ' + p[3] + ' ' + c[1]).toLowerCase().includes(q)));
+        total += items.length;
+        return items.length ? '<section class="sp-cat"><h2>' + esc(c[1]) + '.</h2><p>' + esc(c[2]) + '</p><div class="sp-grid">' + items.map(card).join('') + '</div></section>' : '';
+      }).join('');
+      $('#spEmpty').style.display = total ? 'none' : 'block';
+    }
+    function render() {
+      if (ready) return; ready = true;
+      $('#spN').textContent = P.length; $('#spC').textContent = CATS.length;
+      const chips = $('#spChips');
+      chips.innerHTML = [['all', 'All ' + P.length]].concat(CATS.map((c) => [c[0], c[1]])).map(([k, l]) => '<button type="button" class="sp-chip" data-k="' + k + '" aria-pressed="' + (k === 'all') + '" data-h="select">' + esc(l) + '</button>').join('');
+      chips.addEventListener('click', (e) => { const b = e.target.closest('.sp-chip'); if (!b) return; cat = b.dataset.k; $$('.sp-chip').forEach((x) => x.setAttribute('aria-pressed', x === b)); draw(); });
+      $('#spQ').addEventListener('input', draw);
+      draw();
+    }
+    return { render };
+  })();
   function swTab(k) {
     $$('.swtab').forEach((a) => a.setAttribute('aria-selected', a.dataset.k === k ? 'true' : 'false'));
-    ['swag', 'music', 'fx'].forEach((p) => { const el = $('#sw-' + p); if (el) el.hidden = p !== k; });
-    document.title = k === 'fx' ? 'TecHacks Official Chrome Extension · TecHacks 5.0 Hackathon' : k === 'music' ? 'Official Hackathon Music Album · TecHacks 5.0 Hackathon' : $('#swag').dataset.title;
+    ['swag', 'music', 'fx', 'perks'].forEach((p) => { const el = $('#sw-' + p); if (el) el.hidden = p !== k; });
+    if (k === 'perks') Perks.render();
+    document.title = k === 'perks' ? 'Student perks · TecHacks 5.0 Hackathon' : k === 'fx' ? 'TecHacks Official Chrome Extension · TecHacks 5.0 Hackathon' : k === 'music' ? 'Official Hackathon Music Album · TecHacks 5.0 Hackathon' : $('#swag').dataset.title;
   }
   function route() {
     const h = (location.hash || '').slice(1);
     if (h === 'play') { show('arcade'); Game.open(true); return; }
     if (h === 'talk' || h === 'partners') { show('sponsors'); setTimeout(() => $(h === 'talk' ? '#talk' : '#why').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }), 60); return; }
-    if (h === 'swag' || h === 'music' || h === 'fx') { const was = current; show('swag'); swTab(h); if (was === 'swag') { const tb = $('.swtabs'); if (tb) window.scrollTo({ top: Math.max(0, tb.getBoundingClientRect().top + scrollY - 96), behavior: reduce ? 'auto' : 'smooth' }); } else { const top = () => window.scrollTo({ top: 0, behavior: 'auto' }); setTimeout(top, 0); if (document.readyState !== 'complete') addEventListener('load', () => setTimeout(top, 0), { once: true }); } return; }
+    if (h === 'swag' || h === 'music' || h === 'fx' || h === 'perks') { const was = current; show('swag'); swTab(h); if (was === 'swag') { const tb = $('.swtabs'); if (tb) window.scrollTo({ top: Math.max(0, tb.getBoundingClientRect().top + scrollY - 96), behavior: reduce ? 'auto' : 'smooth' }); } else { const top = () => window.scrollTo({ top: 0, behavior: 'auto' }); setTimeout(top, 0); if (document.readyState !== 'complete') addEventListener('load', () => setTimeout(top, 0), { once: true }); } return; }
     if (h === 'share' || h === 'sharekit') { const was = current; show('brand'); setTimeout(() => { const k = $('#sharekit'); if (k) k.scrollIntoView({ behavior: reduce || !was ? 'auto' : 'smooth' }); }, 60); return; }
     if (h === 'guidelines' || h === 'logofiles') { show('brand'); setTimeout(() => $('#' + h).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }), 60); return; }
     if (h === 'legacy') { show('home'); setTimeout(() => $('#legacy').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }), 60); return; }

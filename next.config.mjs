@@ -6,7 +6,7 @@
  * at "/" and every file in public/ as is, so Vercel deploys it with no build-time
  * changes to the page itself. Pages inside the site are hash routes (#tracks, #fx …).
  */
-const PAGES = 'tracks|schedule|prizes|arcade|board|crew|swag|music|share|fx|sponsors|partners|flown|talk|faq|mypass';
+const PAGES = 'tracks|schedule|prizes|arcade|board|crew|swag|music|share|fx|perks|sponsors|partners|flown|talk|faq|mypass';
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
