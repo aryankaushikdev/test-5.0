@@ -848,7 +848,6 @@ footer{position:relative;z-index:2;background:linear-gradient(180deg,#070A14 0%,
 .sp-off{align-self:flex-start;margin-top:6px;padding:10px 14px;border-radius:999px;border:1px dashed var(--line2);color:var(--muted);font-size:14px}
 .sp-empty{display:none;padding:40px 0;text-align:center;color:var(--muted)}
 .sp-sign p{margin:4px 0 0;color:var(--soft);font-size:15px}
-.sp-cat.top{padding:22px;border-radius:var(--r-lg);border:1.5px solid rgba(255,214,107,.45);background:linear-gradient(135deg,rgba(255,214,107,.08),rgba(255,91,31,.06))}
 .sp-bonus{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin:8px 0 0;padding:24px 26px;border-radius:var(--r-md);background:var(--deep);border:1.5px dashed var(--gold)}
 .sp-bonus>div{flex:1 1 420px;min-width:0}
 .sp-bonus .eyebrow{color:var(--gold)}
@@ -2075,13 +2074,11 @@ kbd{font-family:var(--mono);font-size:.82em;font-weight:700;padding:2px 7px;bord
  ['life','Samsung Student Store','Up to 10% extra off Galaxy phones, tablets and laptops.','Verify with your college email or ID','https://www.samsung.com/in/multistore/campus/smartphones'],
     ];
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-    const TOP = ['GitHub Student Developer Pack','Google AI Plus','Gemini API (Google AI Studio)','Kaggle Notebooks','IndiGo Student Fare'];
     let cat = 'all', ready = false;
     const card = ([, n, o, v, u, t]) => '<article class="sp-card">' + (t && u ? '<span class="sp-tag">' + esc(t) + '</span>' : '') + '<h3>' + esc(n) + '</h3><p class="o">' + esc(o) + '</p><span class="v">' + esc(v) + '</span>' + (u ? '<a class="btn primary sm" href="' + esc(u) + '" target="_blank" rel="noopener" data-h="tap">Claim <span class="arrow" aria-hidden="true">→</span></a>' : '<span class="sp-off">No link: ask on campus</span>') + '</article>';
     function draw() {
       const q = $('#spQ').value.trim().toLowerCase(); let total = 0;
-      const top = (cat === 'all' && !q) ? '<section class="sp-cat top"><h2>Claim these 5 first.</h2><p>The quickest wins before hack day. Everything else is below.</p><div class="sp-grid">' + TOP.map((n) => P.find((p) => p[1] === n)).filter(Boolean).map(card).join('') + '</div></section>' : '';
-      $('#spList').innerHTML = top + CATS.filter((c) => cat === 'all' || c[0] === cat).map((c) => {
+      $('#spList').innerHTML = CATS.filter((c) => cat === 'all' || c[0] === cat).map((c) => {
         const items = P.filter((p) => p[0] === c[0] && (!q || (p[1] + ' ' + p[2] + ' ' + p[3] + ' ' + c[1]).toLowerCase().includes(q)));
         total += items.length;
         return items.length ? '<section class="sp-cat"><h2>' + esc(c[1]) + '.</h2><p>' + esc(c[2]) + '</p><div class="sp-grid">' + items.map(card).join('') + '</div></section>' : '';
